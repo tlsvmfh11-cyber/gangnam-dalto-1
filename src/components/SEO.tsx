@@ -11,7 +11,7 @@ const SEO = ({
   title = '강남 달토 하이퍼블릭 시스템부터 가격까지 - 초보자도 10분이면 이해',
   description = '강남역 도보 3분, 달토 하이퍼블릭 완벽 가이드. 10년 운영 경험으로 초이스 시스템부터 가격 구조까지 투명 공개. 재방문율 73%, 만족도 4.7/5.0. 예약 문의 010-2303-3778',
   keywords = '강남 달토, 강남 하이퍼블릭, 달토 가격, 달토 시스템, 강남역 하이퍼블릭, 달토 예약, 달토 후기',
-  canonical = 'https://gangnam-dalto.com'
+  canonical = 'https://gndalto.com'
 }: SEOProps) => {
   const today = new Date().toISOString();
 
@@ -156,18 +156,41 @@ const SEO = ({
       <meta property="og:description" content={description} />
       <meta property="og:locale" content="ko_KR" />
       <meta property="og:site_name" content="강남 달토" />
+      <meta property="og:image" content={`${canonical}/og-image.jpg`} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content="강남 달토 하이퍼블릭" />
 
       {/* Twitter */}
       <meta property="twitter:card" content="summary_large_image" />
       <meta property="twitter:url" content={canonical} />
       <meta property="twitter:title" content={title} />
       <meta property="twitter:description" content={description} />
+      <meta property="twitter:image" content={`${canonical}/og-image.jpg`} />
+      <meta property="twitter:image:alt" content="강남 달토 하이퍼블릭" />
 
       {/* Viewport */}
       <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
       {/* Theme Color */}
       <meta name="theme-color" content="#7e22ce" />
+      <meta name="msapplication-TileColor" content="#7e22ce" />
+
+      {/* Additional SEO */}
+      <meta name="author" content="강남 달토" />
+      <meta name="creator" content="강남 달토" />
+      <meta name="publisher" content="강남 달토" />
+      <meta name="format-detection" content="telephone=no" />
+      <meta name="mobile-web-app-capable" content="yes" />
+      <meta name="apple-mobile-web-app-capable" content="yes" />
+      <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+      <meta name="apple-mobile-web-app-title" content="강남 달토" />
+
+      {/* Geo Tags */}
+      <meta name="geo.region" content="KR-11" />
+      <meta name="geo.placename" content="서울특별시 강남구" />
+      <meta name="geo.position" content="37.4979;127.0276" />
+      <meta name="ICBM" content="37.4979, 127.0276" />
 
       {/* Schema.org JSON-LD */}
       <script type="application/ld+json">
